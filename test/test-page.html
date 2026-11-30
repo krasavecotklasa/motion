@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Selection capture test page</title>
+  </head>
+  <body>
+    <h1>Selection capture test page</h1>
+    <p id="first">
+      The same words appear again and again: bright morning, quiet morning.
+      Read the <b>bright <a href="#second"><b>morning</b> light</a></b> and
+      notice how nested tags still form one continuous selection.
+    </p>
+    <p id="second">
+      A repeated phrase can cross <a href="#first">a link with <b>bold words</b></a>.
+      Try selecting “morning” in either paragraph, or select across the bold
+      and linked text to inspect the captured quote and its surrounding context.
+    </p>
+  </body>
+</html>
